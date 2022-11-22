@@ -1,5 +1,6 @@
 Welcome to the test wiki!
 
 Discord server: ---
+
 Materials: http://thestudio-docs.codeforall.io[thestudio-docs.codeforall.io]
 
